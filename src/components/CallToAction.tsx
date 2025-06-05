@@ -19,12 +19,6 @@ const CallToAction = () => {
         >
           APPLY NOW
         </Button>
-        
-        <div className="mt-8 text-gray-600">
-          <span className="font-semibold">earnly.me</span>
-          <span className="mx-2">—</span>
-          <span>Private</span>
-        </div>
       </div>
     </div>
   );
