@@ -14,7 +14,7 @@ const CallToAction = () => {
       <div className="max-w-4xl mx-auto text-center">
         <Button 
           onClick={handleApplyClick}
-          className="bg-green-500 hover:bg-green-600 text-white font-bold text-xl px-12 py-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 animate-fade-in"
+          className="bg-green-500 hover:bg-green-600 text-white font-bold text-xl px-12 py-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 animate-pulse-glow"
           size="lg"
         >
           APPLY NOW
