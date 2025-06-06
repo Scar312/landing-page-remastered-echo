@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -114,6 +115,16 @@ export default {
 						transform: 'scale(1.05)',
 						boxShadow: '0 0 40px rgba(34, 197, 94, 0.8)'
 					}
+				},
+				'pulse-slow': {
+					'0%, 100%': {
+						transform: 'scale(1)',
+						boxShadow: '0 0 20px rgba(34, 197, 94, 0.4)'
+					},
+					'50%': {
+						transform: 'scale(1.02)',
+						boxShadow: '0 0 40px rgba(34, 197, 94, 0.8)'
+					}
 				}
 			},
 			animation: {
@@ -121,7 +132,8 @@ export default {
 				'accordion-up': 'accordion-up 0.2s ease-out',
 				'fade-in': 'fade-in 0.6s ease-out',
 				'scale-in': 'scale-in 0.8s ease-out',
-				'pulse-glow': 'pulse-glow 1.5s ease-in-out infinite'
+				'pulse-glow': 'pulse-glow 1.5s ease-in-out infinite',
+				'pulse-slow': 'pulse-slow 4s ease-in-out infinite'
 			}
 		}
 	},
