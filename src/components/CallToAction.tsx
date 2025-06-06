@@ -6,7 +6,7 @@ const CallToAction = () => {
     // This would typically redirect to an application form or external link
     console.log("Apply Now clicked");
     // For demo purposes, we'll show an alert
-    alert("Application form would open here!");
+    window.open("https://dub.sh/cashkey", "_blank");
   };
 
   return (
