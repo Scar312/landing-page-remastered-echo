@@ -5,8 +5,8 @@ const CallToAction = () => {
   const handleApplyClick = () => {
     // This would typically redirect to an application form or external link
     console.log("Apply Now clicked");
-    // For demo purposes, we'll show an alert
-    window.open("https://dub.sh/cashkey", "_self");
+    // Updated link
+    window.open("https://getrewarrds.com/aff_c?offer_id=1145&aff_id=16139", "_self");
   };
 
   return (
