@@ -6,7 +6,7 @@ const CallToAction = () => {
     // This would typically redirect to an application form or external link
     console.log("Apply Now clicked");
     // Updated link
-    window.open("https://getrewarrds.com/aff_c?offer_id=1145&aff_id=16139", "_self");
+    window.open("https://dub.sh/cashkey", "_self");
   };
 
   return (
