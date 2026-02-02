@@ -2,16 +2,16 @@ import ticketmasterLogo from "@/assets/ticketmaster-logo.png";
 
 const Hero = () => {
   return (
-    <div className="bg-gradient-to-br from-blue-600 to-blue-700 py-6 flex flex-col relative overflow-hidden">
+    <div className="bg-gradient-to-br from-blue-600 to-blue-700 py-3 md:py-6 flex flex-col relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-blue-800/20"></div>
       
       {/* Logo at top left */}
-      <div className="relative z-10 p-6">
+      <div className="relative z-10 px-4 py-2 md:p-6">
         <img 
           src={ticketmasterLogo} 
           alt="Ticketmaster" 
-          className="h-10 md:h-12 object-contain"
+          className="h-6 md:h-10 object-contain"
         />
       </div>
       
