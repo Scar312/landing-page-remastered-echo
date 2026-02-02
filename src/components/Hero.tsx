@@ -11,7 +11,7 @@ const Hero = () => {
         <img 
           src={ticketmasterLogo} 
           alt="Ticketmaster" 
-          className="h-6 md:h-10 object-contain"
+          className="h-8 md:h-10 object-contain"
         />
       </div>
       
