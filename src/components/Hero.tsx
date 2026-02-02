@@ -2,7 +2,7 @@ import ticketmasterLogo from "@/assets/ticketmaster-logo.png";
 
 const Hero = () => {
   return (
-    <div className="bg-gradient-to-br from-blue-600 to-blue-700 min-h-[50vh] flex flex-col relative overflow-hidden">
+    <div className="bg-gradient-to-br from-blue-600 to-blue-700 py-6 flex flex-col relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-blue-800/20"></div>
       

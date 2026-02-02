@@ -109,21 +109,21 @@ export default {
 				'pulse-glow': {
 					'0%, 100%': {
 						transform: 'scale(1)',
-						boxShadow: '0 0 20px rgba(34, 197, 94, 0.4)'
+						boxShadow: '0 0 20px rgba(37, 99, 235, 0.4)'
 					},
 					'50%': {
 						transform: 'scale(1.05)',
-						boxShadow: '0 0 40px rgba(34, 197, 94, 0.8)'
+						boxShadow: '0 0 40px rgba(37, 99, 235, 0.8)'
 					}
 				},
 				'pulse-slow': {
 					'0%, 100%': {
 						transform: 'scale(1)',
-						boxShadow: '0 0 20px rgba(34, 197, 94, 0.4)'
+						boxShadow: '0 0 20px rgba(37, 99, 235, 0.4)'
 					},
 					'50%': {
 						transform: 'scale(1.02)',
-						boxShadow: '0 0 40px rgba(34, 197, 94, 0.8)'
+						boxShadow: '0 0 40px rgba(37, 99, 235, 0.8)'
 					}
 				}
 			},
