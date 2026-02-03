@@ -1,9 +1,14 @@
 const HowToQualify = () => {
   const steps = [
     "Go Through A Quick Questionnaire",
-    "Submit Your Student ID and Ticketmaster Email",
+    "Submit Your Ticketmaster Email",
     "Complete 5-8 Recommended Tasks",
     "We'll Go Through Your Application And Email You Within 24hrs"
+  ];
+
+  const locations = [
+    "New York", "Los Angeles", "Chicago", "Houston", "Phoenix",
+    "Philadelphia", "San Antonio", "San Diego", "Dallas", "Austin"
   ];
 
   return (
@@ -14,9 +19,18 @@ const HowToQualify = () => {
           <h1 className="text-4xl md:text-5xl font-black text-slate-900 mb-4 animate-fade-in">
             Save Up To 90% on Ticketmaster!
           </h1>
-          <p className="text-2xl md:text-3xl font-bold text-blue-600 animate-fade-in">
-            STUDENT'S ONLY
-          </p>
+          
+          {/* Locations */}
+          <div className="flex flex-wrap justify-center gap-2 mt-6">
+            {locations.map((location, index) => (
+              <span 
+                key={index}
+                className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium"
+              >
+                {location}
+              </span>
+            ))}
+          </div>
         </div>
 
         {/* How to Qualify Section */}
