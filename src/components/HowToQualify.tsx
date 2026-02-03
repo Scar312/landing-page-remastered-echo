@@ -1,3 +1,5 @@
+import { MapPin } from "lucide-react";
+
 const HowToQualify = () => {
   const steps = [
     "Go Through A Quick Questionnaire",
@@ -6,10 +8,7 @@ const HowToQualify = () => {
     "We'll Go Through Your Application And Email You Within 24hrs"
   ];
 
-  const locations = [
-    "New York", "Los Angeles", "Chicago", "Houston", "Phoenix",
-    "Philadelphia", "San Antonio", "San Diego", "Dallas", "Austin"
-  ];
+  const locations = ["USA", "UK", "CA", "AU"];
 
   return (
     <div className="bg-slate-50 py-16 px-4">
@@ -21,14 +20,15 @@ const HowToQualify = () => {
           </h1>
           
           {/* Locations */}
-          <div className="flex flex-wrap justify-center gap-2 mt-6">
+          <div className="flex flex-wrap justify-center gap-4 mt-6">
             {locations.map((location, index) => (
-              <span 
+              <div 
                 key={index}
-                className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium"
+                className="flex items-center gap-1 bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-bold"
               >
+                <MapPin size={16} />
                 {location}
-              </span>
+              </div>
             ))}
           </div>
         </div>
