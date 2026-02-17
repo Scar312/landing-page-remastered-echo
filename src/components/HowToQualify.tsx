@@ -2,10 +2,10 @@ import { MapPin } from "lucide-react";
 
 const HowToQualify = () => {
   const steps = [
-    "Go Through A Quick Questionnaire",
-    "Submit Your Ticketmaster Email",
-    "Complete 3-5 Recommended Tasks",
-    "We'll Go Through Your Application And Email You Within 24hrs"
+    "Answer a Few Simple Questions",
+    "Drop In Your Ticketmaster Email",
+    "Knock Out a Few Quick Tasks",
+    "Sit Back — We'll Get Back to You Within 24 Hours!"
   ];
 
   const locations = ["USA", "UK", "CA", "AU"];
