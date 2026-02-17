@@ -4,7 +4,7 @@ const HowToQualify = () => {
   const steps = [
     "Answer a Few Simple Questions",
     "Drop In Your Ticketmaster Email",
-    "Knock Out 3-5 Quick Tasks",
+    "Complete 3-5 Recommended Tasks",
     "Sit Back — We'll Get Back to You Within 24 Hours!"
   ];
 
